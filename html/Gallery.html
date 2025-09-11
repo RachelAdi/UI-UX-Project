@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Luxury Bakery - Gallery</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="/picture/confectionery.png" alt="Luxury Bakery Logo" />
+        <link
+          href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+          rel="stylesheet"
+        />
+      </div>
+      <nav>
+        <ul>
+          <li><a href="/html/Home.html">Home</a></li>
+          <li><a href="/html/Menu.html">Menu</a></li>
+          <li><a href="/html/Gallery.html">Gallery</a></li>
+          <li><a href="/html/Blog.html">Blog</a></li>
+          <li><a href="/html/About.html">About</a></li>
+          <li><a href="/html/Contact.html">Contact</a></li>
+          <li><a href="/html/FAQ.html">FAQ</a></li>
+          <li><a href="/html/Trivia.html">Trivia</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-items">
+          <img src="/picture/GALLERY/images (4).jpg" alt="Dessert 1" />
+          <img src="/picture/GALLERY/images (5).jpg" alt="Dessert 2" />
+          <img src="/picture/GALLERY/images (6).jpg" alt="Dessert 3" />
+          <img
+            src="/picture/GALLERY/pexels-valeriya-29380192.jpg"
+            alt="Dessert 4"
+          />
+          <img src="/picture/GALLERY/הורדה (1).jpg" alt="Dessert 5" />
+          <img src="/picture/GALLERY/הורדה (2).jpg" alt="Dessert 6" />
+          <img src="/picture/GALLERY/הורדה (4).jpg" alt="Dessert 7" />
+          <img
+            src="/picture/GALLERY/pexels-cheng-9280137-17865992.jpg"
+            alt="Dessert 8"
+          />
+          <img src="/picture/GALLERY/100_Chocolate_Cake.webp" alt="Dessert 9" />
+          <img
+            src="/picture/GALLERY/pexels-matvalina-17180451.jpg"
+            alt="Dessert 10"
+          />
+          <img
+            src="/picture/GALLERY/pexels-matvalina-18902652.jpg"
+            alt="Dessert 11"
+          />
+          <img
+            src="/picture/GALLERY/pexels-rahel-r-179881530-11178478.jpg"
+            alt="Dessert 12"
+          />
+          <img src="/picture/GALLERY/9_1.webp" alt="Dessert 13" />
+          <img src="/picture/GALLERY/Seasonal.webp" alt="Dessert 14" />
+          <img
+            src="/picture/GALLERY/pexels-eliftekkaya-10831461.jpg"
+            alt="Dessert 15"
+          />
+        </div>
+      </section>
+      <section class="gallery-videos">
+        <h2>Videos</h2>
+        <div class="video-items">
+          <iframe
+            src="https://www.youtube.com/embed/Vh30tZeWtyk"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+          <iframe
+            src="https://www.youtube.com/embed/1zrxJ5ySyok"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+          <iframe
+            src="https://www.youtube.com/embed/M6FZr7lkNp0"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+          <iframe
+            src="https://www.youtube.com/embed/iDcekQeBGOY"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+          <iframe
+            src="https://www.youtube.com/embed/TQqu4cvvO4E"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <!-- פרטי בונה האתר -->
+        <div class="footer-section">
+          <h3>Fullstack Web Developer © 2025 Rachel Adi Lavon</h3>
+          <p>Building luxurious and elegant websites. All rights reserved.</p>
+        </div>
+
+        <!-- קישורים פנימיים -->
+        <div class="footer-section">
+          <h4>Learn More</h4>
+          <ul>
+            <li><a href="/html/About.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li><a href="/html/Contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- אייקונים של רשתות חברתיות -->
+        <div class="footer-section">
+          <h4>Stay Connected</h4>
+          <div class="social-icons">
+            <a href="/html/Gallery.html" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="/html/Gallery.html" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="/html/Gallery.html" aria-label="Twitter"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="/html/Gallery.html" aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+      <span class="close">&times;</span>
+      <span class="prev">&#10094;</span>
+      <img class="lightbox-content" id="lightbox-img" />
+      <span class="next">&#10095;</span>
+    </div>
+
+    <script src="/js/gallery.js"></script>
+    <script src="/js/script.js"></script>
+  </body>
+</html>

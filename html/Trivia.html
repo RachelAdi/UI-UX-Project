@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Luxury Bakery - Trivia</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <div class="logo">
+      <img src="/picture/confectionery.png" alt="Luxury Bakery Logo" />
+      <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    </div>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="images/logo.png" alt="Luxury Bakery Logo" />
+        <span>Luxury Bakery</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="/html/Home.html">Home</a></li>
+          <li><a href="/html/Menu.html">Menu</a></li>
+          <li><a href="/html/Gallery.html">Gallery</a></li>
+          <li><a href="/html/Blog.html">Blog</a></li>
+          <li><a href="/html/About.html">About</a></li>
+          <li><a href="/html/Contact.html">Contact</a></li>
+          <li><a href="/html/FAQ.html">FAQ</a></li>
+          <li><a href="/html/Trivia.html">Trivia</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="fullpage-wrapper">
+      <section class="trivia-game">
+        <div class="trivia-container">
+          <h2>Luxury Bakery Trivia!</h2>
+          <!-- מסך פתיחה -->
+          <div id="start-screen">
+            <p>Think you know everything about our bakery? Let’s find out!</p>
+            <button id="start-btn">Start Game</button>
+          </div>
+          <div id="question-container" style="display: none">
+            <p id="question">Question will appear here</p>
+            <div class="answers"></div>
+          </div>
+          <div id="score-container" style="display: none">
+            <h3>Your Score: <span id="score">0</span>/10</h3>
+            <p id="final-message">You did great!</p>
+            <button id="restart-btn">Play Again</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <!-- פרטי בונה האתר -->
+        <div class="footer-section">
+          <h3>Fullstack Web Developer © 2025 Rachel Adi Lavon</h3>
+          <p>Building luxurious and elegant websites. All rights reserved.</p>
+        </div>
+
+        <!-- קישורים פנימיים -->
+        <div class="footer-section">
+          <h4>Learn More</h4>
+          <ul>
+            <li><a href="/html/About.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li><a href="/html/Contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- אייקונים של רשתות חברתיות -->
+        <div class="footer-section">
+          <h4>Stay Connected</h4>
+          <div class="social-icons">
+            <a href="/html/Trivia.html" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="/html/Trivia.html" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="/html/Trivia.html" aria-label="Twitter"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="/html/Trivia.html" aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="/js/trivia.js"></script>
+    <script src="/js/script.js"></script>
+  </body>
+</html>
