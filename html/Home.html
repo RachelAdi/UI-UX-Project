@@ -3,11 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <title>Luxury Bakery - Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
@@ -19,10 +23,7 @@
           rel="stylesheet"
         />
       </div>
-      <div class="burger" id="burger">
-        &#9776;
-        <!-- <i class="fas fa-bars"></i> -->
-      </div>
+      <div class="burger" id="burger">&#9776;</div>
       <nav>
         <ul id="nav-links">
           <li>
@@ -70,14 +71,12 @@
     </header>
 
     <main>
-      <!-- Hero Section -->
-
       <!-- SLIDER -->
       <section class="hero-slider">
         <div class="slides">
           <div class="slide active">
             <img
-              src="/picture/pexels-helloaesthe-8718009.jpg"
+              src="/picture/HOME/pexels-helloaesthe-8718009.jpg"
               alt="Dessert 3"
             />
             <div class="caption">Macaron Magic</div>
@@ -85,27 +84,31 @@
 
           <div class="slide">
             <img
-              src="/picture/pexels-cheng-9280137-17865992.jpg"
+              src="/picture/HOME/pexels-cheng-9280137-17865992.jpg"
               alt="Dessert 2"
             />
             <div class="caption">Strawberry Heaven</div>
           </div>
           <div class="slide">
             <img
-              src="/picture/pexels-rahel-r-179881530-11178478.jpg"
+              src="/picture/HOME/pexels-rahel-r-179881530-11178478.jpg"
               alt="Dessert 1"
             />
             <div class="caption">Chocolate Dreams</div>
           </div>
           <div class="slide">
-            <img src="/picture/pexels-farhad-8738018.jpg" alt="Dessert 4" />
+            <img
+              src="/picture/HOME/pexels-farhad-8738018.jpg"
+              alt="Dessert 4"
+            />
             <div class="caption">Luxury Platters</div>
           </div>
         </div>
         <div class="dots"></div>
         <!-- BANNERS -->
         <div class="side-banner right" data-aos="fade-left">
-          <p>Join Our Baking Workshop!</p>
+          <img src="/picture/HOME/images (2).jpg" alt="chef" />
+          <a href="/html/Contact.html"> <h2>Join Our Baking Workshop!</h2> </a>
         </div>
       </section>
 
@@ -123,16 +126,16 @@
         <h2>Our Featured Desserts</h2>
         <div class="featured-items">
           <div class="item">
-            <a href="/html/Menu.html" class="btn">
-              <img src="/picture/הורדה (3).jpg" alt="Chocolate Delight" />
+            <a href="/html/Menu.html#Cakes" class="btn">
+              <img src="/picture/HOME/הורדה (3).jpg" alt="Chocolate Delight" />
               <h3>Chocolate Delight</h3>
               <p>Rich and creamy chocolate cake with a hint of espresso.</p>
             </a>
           </div>
           <div class="item">
-            <a href="/html/Menu.html" class="btn">
+            <a href="/html/Menu.html#Tarts & Eclairs" class="btn">
               <img
-                src="/picture/pexels-teresa-jang-6930116-20228226.jpg"
+                src="/picture/HOME/pexels-teresa-jang-6930116-20228226.jpg"
                 alt="Strawberry Cheesecake"
               />
               <h3>Strawberry Cheesecake</h3>
@@ -140,9 +143,9 @@
             </a>
           </div>
           <div class="item">
-            <a href="/html/Menu.html" class="btn">
+            <a href="/html/Menu.html#macarons" class="btn">
               <img
-                src="/picture/pexels-helloaesthe-8718009.jpg"
+                src="/picture/HOME/Maple-Pecan-Macarons-2.jpeg"
                 alt="Macaron Collection"
               />
               <h3>Macaron Collection</h3>
@@ -150,9 +153,9 @@
             </a>
           </div>
           <div class="item">
-            <a href="/html/Menu.html" class="btn">
+            <a href="/html/Menu.html#Tarts & Eclairs" class="btn">
               <img
-                src="/picture/pexels-farhad-8738018.jpg"
+                src="/picture/HOME/pexels-farhad-8738018.jpg"
                 alt="DESSERT PLATTER"
               />
               <h3>Dessert Platter</h3>
@@ -167,13 +170,10 @@
     </main>
     <footer>
       <div class="footer-container">
-        <!-- פרטי בונה האתר -->
         <div class="footer-section">
           <h3>Fullstack Web Developer © 2025 Rachel Adi Lavon</h3>
           <p>Building luxurious and elegant websites. All rights reserved.</p>
         </div>
-
-        <!-- קישורים פנימיים -->
         <div class="footer-section">
           <h4>Learn More</h4>
           <ul>
@@ -186,8 +186,6 @@
             <li><a href="/html/Contact.html">Contact</a></li>
           </ul>
         </div>
-
-        <!-- אייקונים של רשתות חברתיות -->
         <div class="footer-section">
           <h4>Stay Connected</h4>
           <div class="social-icons">
@@ -207,11 +205,64 @@
         </div>
       </div>
     </footer>
-    <script src="/js/script.js"></script>
-    <script src="/js/home.js"></script>
+    <script src="/script.js"></script>
+    <script>
+      // ======= SLIDER =======
+      const slides = document.querySelectorAll(".slide");
+      const dotsContainer = document.querySelector(".dots");
+      slides.forEach((_, i) => {
+        const dot = document.createElement("span");
+        if (i === 0) dot.classList.add("active");
+        dotsContainer.appendChild(dot);
+
+        dot.addEventListener("click", () => {
+          showSlide(i);
+          resetInterval();
+        });
+      });
+
+      let currentSlide = 0;
+      let slideInterval = setInterval(nextSlide, 4000);
+
+      function showSlide(index) {
+        slides.forEach((slide, i) => {
+          slide.classList.toggle("active", i === index);
+        });
+        const dots = dotsContainer.querySelectorAll("span");
+        dots.forEach((dot, i) => {
+          dot.classList.toggle("active", i === index);
+        });
+
+        currentSlide = index;
+      }
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+      }
+      function resetInterval() {
+        clearInterval(slideInterval);
+        slideInterval = setInterval(nextSlide, 2500);
+      }
+      showSlide(0);
+
+      // ======= SIDE BANNERS =======
+      const sideBanners = document.querySelectorAll(".side-banner");
+      sideBanners.forEach((banner) => {
+        banner.style.opacity = "0";
+        banner.style.transform = "translateY(-30px) scale(0.95)";
+      });
+      window.addEventListener("load", () => {
+        sideBanners.forEach((banner, i) => {
+          setTimeout(() => {
+            banner.style.opacity = "1";
+            banner.style.transform = "translateY(0) scale(1)";
+          }, 1000 * i);
+        });
+      });
+    </script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-      AOS.init(); // הפעלת האנימציות
+      AOS.init();
     </script>
   </body>
 </html>

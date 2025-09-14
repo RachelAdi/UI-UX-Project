@@ -2,10 +2,15 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Luxury Bakery - About</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
     />
 
     <link rel="stylesheet" href="/style.css" />
@@ -19,16 +24,49 @@
           rel="stylesheet"
         />
       </div>
+      <div class="burger" id="burger">&#9776;</div>
       <nav>
-        <ul>
-          <li><a href="/html/Home.html">Home</a></li>
-          <li><a href="/html/Menu.html">Menu</a></li>
-          <li><a href="/html/Gallery.html">Gallery</a></li>
-          <li><a href="/html/Blog.html">Blog</a></li>
-          <li><a href="/html/About.html">About</a></li>
-          <li><a href="/html/Contact.html">Contact</a></li>
-          <li><a href="/html/FAQ.html">FAQ</a></li>
-          <li><a href="/html/Trivia.html">Trivia</a></li>
+        <ul id="nav-links">
+          <li>
+            <a href="/html/Home.html"
+              ><i class="fas fa-home"></i><span>Home</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Menu.html"
+              ><i class="fas fa-utensils"></i><span>Menu</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Gallery.html"
+              ><i class="fas fa-image"></i><span>Gallery</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Blog.html"
+              ><i class="fas fa-blog"></i><span>Blog</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/About.html"
+              ><i class="fas fa-user"></i><span>About</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Contact.html"
+              ><i class="fas fa-envelope"></i><span>Contact</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/FAQ.html"
+              ><i class="fas fa-question-circle"></i><span>FAQ</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Trivia.html"
+              ><i class="fas fa-gamepad"></i><span>Trivia</span></a
+            >
+          </li>
         </ul>
       </nav>
     </header>
@@ -56,34 +94,39 @@
                 story."</strong
               >
             </p>
-            <p>
-              Antoine’s journey began in a small family bakery in Lyon, where he
-              first discovered his passion for pastry. Over the years, his
-              unique style has evolved, blending the traditions of French
-              patisserie with contemporary artistic presentation. Every creation
-              reflects a dedication to detail, precision, and the pursuit of
-              perfection.
-            </p>
-            <p>
-              Beyond crafting exquisite desserts, Chef Antoine is devoted to
-              mentoring young pastry chefs, sharing his knowledge and inspiring
-              the next generation to dream big and work with passion. His
-              workshops and masterclasses are sought after by culinary
-              enthusiasts around the world.
-            </p>
-            <p>
-              At our patisserie, guests are invited to experience more than just
-              a sweet indulgence. Each cake and pastry is designed to awaken the
-              senses — the sight of delicate artistry, the fragrance of fine
-              ingredients, the texture of balanced layers, and the unforgettable
-              taste that lingers long after the last bite.
-            </p>
-            <p>
-              Our vision is to transform everyday moments into celebrations and
-              create desserts that bring people together. Whether it is a
-              birthday, a wedding, or simply a quiet afternoon treat, Chef
-              Antoine ensures every guest leaves with a memory worth cherishing.
-            </p>
+            <div id="more-text" class="collapsed">
+              <p>
+                Antoine’s journey began in a small family bakery in Lyon, where
+                he first discovered his passion for pastry. Over the years, his
+                unique style has evolved, blending the traditions of French
+                patisserie with contemporary artistic presentation. Every
+                creation reflects a dedication to detail, precision, and the
+                pursuit of perfection.
+              </p>
+              <p>
+                Beyond crafting exquisite desserts, Chef Antoine is devoted to
+                mentoring young pastry chefs, sharing his knowledge and
+                inspiring the next generation to dream big and work with
+                passion. His workshops and masterclasses are sought after by
+                culinary enthusiasts around the world.
+              </p>
+              <p>
+                At our patisserie, guests are invited to experience more than
+                just a sweet indulgence. Each cake and pastry is designed to
+                awaken the senses — the sight of delicate artistry, the
+                fragrance of fine ingredients, the texture of balanced layers,
+                and the unforgettable taste that lingers long after the last
+                bite.
+              </p>
+              <p>
+                Our vision is to transform everyday moments into celebrations
+                and create desserts that bring people together. Whether it is a
+                birthday, a wedding, or simply a quiet afternoon treat, Chef
+                Antoine ensures every guest leaves with a memory worth
+                cherishing.
+              </p>
+            </div>
+            <button id="read-more-btn" class="read-more">Read More</button>
           </div>
         </div>
       </section>
@@ -91,13 +134,10 @@
 
     <footer>
       <div class="footer-container">
-        <!-- פרטי בונה האתר -->
         <div class="footer-section">
           <h3>Fullstack Web Developer © 2025 Rachel Adi Lavon</h3>
           <p>Building luxurious and elegant websites. All rights reserved.</p>
         </div>
-
-        <!-- קישורים פנימיים -->
         <div class="footer-section">
           <h4>Learn More</h4>
           <ul>
@@ -110,8 +150,6 @@
             <li><a href="/html/Contact.html">Contact</a></li>
           </ul>
         </div>
-
-        <!-- אייקונים של רשתות חברתיות -->
         <div class="footer-section">
           <h4>Stay Connected</h4>
           <div class="social-icons">
@@ -131,6 +169,24 @@
         </div>
       </div>
     </footer>
-    <script src="/js/script.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const btn = document.getElementById("read-more-btn");
+        const moreText = document.getElementById("more-text");
+
+        btn.addEventListener("click", () => {
+          if (moreText.classList.contains("collapsed")) {
+            moreText.classList.remove("collapsed");
+            moreText.classList.add("expanded");
+            btn.textContent = "Read Less";
+          } else {
+            moreText.classList.remove("expanded");
+            moreText.classList.add("collapsed");
+            btn.textContent = "Read More";
+          }
+        });
+      });
+    </script>
+    <script src="/script.js"></script>
   </body>
 </html>

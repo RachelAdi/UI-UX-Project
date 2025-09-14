@@ -2,11 +2,13 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Luxury Bakery - Blog</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="/style.css" />
   </head>
@@ -19,16 +21,49 @@
           rel="stylesheet"
         />
       </div>
+      <div class="burger" id="burger">&#9776;</div>
       <nav>
-        <ul>
-          <li><a href="/html/Home.html">Home</a></li>
-          <li><a href="/html/Menu.html">Menu</a></li>
-          <li><a href="/html/Gallery.html">Gallery</a></li>
-          <li><a href="/html/Blog.html">Blog</a></li>
-          <li><a href="/html/About.html">About</a></li>
-          <li><a href="/html/Contact.html">Contact</a></li>
-          <li><a href="/html/FAQ.html">FAQ</a></li>
-          <li><a href="/html/Trivia.html">Trivia</a></li>
+        <ul id="nav-links">
+          <li>
+            <a href="/html/Home.html"
+              ><i class="fas fa-home"></i><span>Home</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Menu.html"
+              ><i class="fas fa-utensils"></i><span>Menu</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Gallery.html"
+              ><i class="fas fa-image"></i><span>Gallery</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Blog.html"
+              ><i class="fas fa-blog"></i><span>Blog</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/About.html"
+              ><i class="fas fa-user"></i><span>About</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Contact.html"
+              ><i class="fas fa-envelope"></i><span>Contact</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/FAQ.html"
+              ><i class="fas fa-question-circle"></i><span>FAQ</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Trivia.html"
+              ><i class="fas fa-gamepad"></i><span>Trivia</span></a
+            >
+          </li>
         </ul>
       </nav>
     </header>
@@ -36,13 +71,18 @@
     <main>
       <section class="blog">
         <h2>Our Blog</h2>
-        <div class="blog-posts">
+        <div class="blog-posts small-posts">
           <article class="post">
             <h3>5 Tips for Perfect Macarons</h3>
             <p>
               Learn how to bake delicate and colorful French macarons at home.
             </p>
-            <a href="#">Read More</a>
+            <a
+              href="https://www.mollyjwilk.com/20-tips-for-making-french-macarons-at-home/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Read More</a
+            >
           </article>
           <article class="post">
             <h3>Chocolate Trends 2025</h3>
@@ -50,12 +90,60 @@
               Discover the latest chocolate creations and desserts taking over
               luxury bakeries.
             </p>
-            <a href="#">Read More</a>
+            <a
+              href="https://www.callebaut.com/en/top-chocolate-trends"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Read More</a
+            >
           </article>
           <article class="post">
             <h3>Seasonal Fruit Desserts</h3>
             <p>How to make the most of seasonal fruits in your desserts.</p>
-            <a href="#">Read More</a>
+            <a
+              href="https://www.foodandwine.com/desserts/fruit-desserts"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Read More</a
+            >
+          </article>
+        </div>
+        <div class="blog-posts large-posts">
+          <article class="post">
+            <h2>The Dessert That Steals the Show: Chocolate & Caramel Tart</h2>
+            <img
+              src="/picture/BLOG/images (2).jpg"
+              alt="Chocolate & Caramel Tart"
+            />
+            <p>
+              Sometimes, one dessert is all it takes to make your guests fall in
+              love. This chocolate & caramel tart combines deep flavors with an
+              elegant look – and it’s easier to make than it seems.
+            </p>
+            <p>
+              My tip: let the caramel cool completely before adding the
+              chocolate layer to keep the textures perfectly balanced.
+            </p>
+          </article>
+
+          <article class="post">
+            <h2>Magazine-Looking?
+                <BR> 5 Secrets for Picture-Perfect Pastries in style</BR></h2>
+
+            <img src="/picture/BLOG/images (3).jpg" alt="Pastry baking tips" />
+            <p>
+              Elegant pastries are not just about taste – presentation matters
+              just as much. Here are five secrets that professional chefs use to
+              create pastries that look like they came straight out of a
+              Michelin-starred kitchen.
+            </p>
+            <ul>
+              <li>Use high-quality butter for a flaky, golden texture.</li>
+              <li>Chill your dough before baking for sharper details.</li>
+              <li>Brush with egg wash for that irresistible glossy finish.</li>
+              <li>Decorate with minimalistic touches – less is often more.</li>
+              <li>Serve on elegant plates to elevate the entire experience.</li>
+            </ul>
           </article>
         </div>
       </section>
@@ -63,13 +151,11 @@
 
     <footer>
       <div class="footer-container">
-        <!-- פרטי בונה האתר -->
         <div class="footer-section">
           <h3>Fullstack Web Developer © 2025 Rachel Adi Lavon</h3>
           <p>Building luxurious and elegant websites. All rights reserved.</p>
         </div>
 
-        <!-- קישורים פנימיים -->
         <div class="footer-section">
           <h4>Learn More</h4>
           <ul>
@@ -82,8 +168,6 @@
             <li><a href="/html/Contact.html">Contact</a></li>
           </ul>
         </div>
-
-        <!-- אייקונים של רשתות חברתיות -->
         <div class="footer-section">
           <h4>Stay Connected</h4>
           <div class="social-icons">
@@ -103,6 +187,6 @@
         </div>
       </div>
     </footer>
-    <script src="/js/script.js"></script>
+    <script src="/script.js"></script>
   </body>
 </html>

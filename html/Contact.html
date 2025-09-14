@@ -2,10 +2,15 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Luxury Bakery - Contact</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
     />
 
     <link rel="stylesheet" href="/style.css" />
@@ -19,16 +24,49 @@
           rel="stylesheet"
         />
       </div>
+      <div class="burger" id="burger">&#9776;</div>
       <nav>
-        <ul>
-          <li><a href="/html/Home.html">Home</a></li>
-          <li><a href="/html/Menu.html">Menu</a></li>
-          <li><a href="/html/Gallery.html">Gallery</a></li>
-          <li><a href="/html/Blog.html">Blog</a></li>
-          <li><a href="/html/About.html">About</a></li>
-          <li><a href="/html/Contact.html">Contact</a></li>
-          <li><a href="/html/FAQ.html">FAQ</a></li>
-          <li><a href="/html/Trivia.html">Trivia</a></li>
+        <ul id="nav-links">
+          <li>
+            <a href="/html/Home.html"
+              ><i class="fas fa-home"></i><span>Home</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Menu.html"
+              ><i class="fas fa-utensils"></i><span>Menu</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Gallery.html"
+              ><i class="fas fa-image"></i><span>Gallery</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Blog.html"
+              ><i class="fas fa-blog"></i><span>Blog</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/About.html"
+              ><i class="fas fa-user"></i><span>About</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Contact.html"
+              ><i class="fas fa-envelope"></i><span>Contact</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/FAQ.html"
+              ><i class="fas fa-question-circle"></i><span>FAQ</span></a
+            >
+          </li>
+          <li>
+            <a href="/html/Trivia.html"
+              ><i class="fas fa-gamepad"></i><span>Trivia</span></a
+            >
+          </li>
         </ul>
       </nav>
     </header>
@@ -47,9 +85,7 @@
           <label for="message">Message:</label>
           <textarea id="message" name="message" rows="5" required></textarea>
 
-          <button type="submit">
-            <a href="/html/Thanks.html">Send Message</a>
-          </button>
+          <button type="submit" id="send-btn">Send Message</button>
         </form>
         <div class="contact-info">
           <p>Email: contact@luxurybakery.com</p>
@@ -61,13 +97,11 @@
 
     <footer>
       <div class="footer-container">
-        <!-- פרטי בונה האתר -->
         <div class="footer-section">
           <h3>Fullstack Web Developer © 2025 Rachel Adi Lavon</h3>
           <p>Building luxurious and elegant websites. All rights reserved.</p>
         </div>
 
-        <!-- קישורים פנימיים -->
         <div class="footer-section">
           <h4>Learn More</h4>
           <ul>
@@ -81,7 +115,6 @@
           </ul>
         </div>
 
-        <!-- אייקונים של רשתות חברתיות -->
         <div class="footer-section">
           <h4>Stay Connected</h4>
           <div class="social-icons">
@@ -101,6 +134,28 @@
         </div>
       </div>
     </footer>
-    <script src="/js/script.js"></script>
+    <script>
+      const form = document.querySelector("form");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault(); 
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+        if (!name || !email || !message) {
+          alert("Please fill in all fields.");
+          return;
+        }
+        const emailPattern = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+        if (!emailPattern.test(email)) {
+          alert("Please enter a valid email address.");
+          return;
+        }
+        window.location.href = "/html/Thanks.html";
+      });
+    </script>
+
+    <script src="/script.js"></script>
   </body>
 </html>
